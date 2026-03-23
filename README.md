@@ -107,13 +107,6 @@ streamlit run app.py
 
 ---
 
-## ⚠️ Limites
-
-- Dépendance au scraping (sites protégés)
-- Pas de mémoire conversationnelle
-- Latence liée au modèle
-
----
 
 ## 🔮 Perspectives
 
